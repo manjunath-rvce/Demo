@@ -1,4 +1,4 @@
-red is a  first color in rainbow
+red is the primary color in rainbow
 orange is the second color in rainbow
 yellow is the third color in rainbow
 Green is the fourth color
